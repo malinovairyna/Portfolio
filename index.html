@@ -22,7 +22,7 @@
   --yolk:#F4C531;
   --sky:#8ECFF0;
   --tang:#F08A3C;
-  --poppy:#D93A2D;
+  --poppy:#f2594e;
   --display:"Bricolage Grotesque","Arial Black",system-ui,sans-serif;
   --text:"Newsreader",Georgia,"Times New Roman",serif;
   --gut:clamp(16px,2.2vw,32px);
@@ -56,19 +56,19 @@ a{color:inherit}
 .hero{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gut);padding-top:clamp(1rem,3vw,3rem)}
 .name{
   grid-column:1/10;grid-row:1;margin:0;position:relative;z-index:2;
-  font-family:var(--display);font-weight:800;line-height:.86;letter-spacing:-.045em;
+  font-family:var(--display);font-weight:800;line-height:.86;letter-spacing:.03em;
   font-size:clamp(4.1rem,10.6vw,11rem);
 }
 .name span{display:block}
 .n1{font-variation-settings:"wdth" 78}
 .n2{font-variation-settings:"wdth" 100;padding-left:.4em;margin-top:.02em}
 .photo{
-  grid-column:9/13;grid-row:1/4;align-self:start;margin:clamp(.5rem,2vw,2rem) 0 0;position:relative;z-index:1;
-  transform:rotate(2.4deg);
+grid-column:9/13;grid-row:1/4;align-self:start;margin:clamp(.5rem,2vw,2rem) 0 0;position:relative;z-index:1;
+transform:rotate(2.4deg);
 }
-.photo .blob,.photo .frame{border-radius:999px 999px 10px 10px}
-.photo .blob{position:absolute;inset:0;background:var(--yolk);transform:translate(16px,16px)}
-.photo .frame{position:relative;aspect-ratio:5/6;border:3px solid var(--ink);overflow:hidden;background:var(--sky)}
+.photo .blob,.photo .frame{border-radius:50%}
+.photo .blob{position:absolute;inset:0;background:var(--yolk);transform:translate(14px,14px)}
+.photo .frame{position:relative;aspect-ratio:1/1;border:3px solid var(--ink);overflow:hidden;background:var(--sky)}
 .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block}
 .trail{grid-column:1/-1;grid-row:2;position:relative;z-index:3;margin-top:-.5rem;pointer-events:none}
 .trail svg{width:100%;height:auto;display:block;overflow:visible}
@@ -197,7 +197,7 @@ footer{padding-block:2rem 3rem;display:flex;justify-content:space-between;gap:1r
 
 /* ---------- responsive ---------- */
 @media (max-width:900px){
-  .name{grid-column:1/-1;font-size:clamp(3.8rem,17vw,8rem)}
+  .name{grid-column:1/-1;font-size:clamp(3.6rem,15vw,7.5rem);letter-spacing:.02em;}
   .photo{grid-column:7/13;grid-row:2;margin-top:.5rem}
   .trail{grid-row:3;margin-top:-1rem}
   .lede{grid-column:1/-1;grid-row:4}
@@ -369,8 +369,8 @@ footer{padding-block:2rem 3rem;display:flex;justify-content:space-between;gap:1r
           <path d="M158 52 V88 M140 70 H176" stroke-width="2"/>
         </g>
       </svg>
-      <h3>Design against build</h3>
-      <p>Holding what shipped up against what was drawn in Figma, and noticing when the two differ by a few pixels.</p>
+      <h3>Design as quality</h3>
+      <p>Design goes first — it's what users and clients notice the moment they open the product. I spot every visual discrepancy and polish the details until the build matches the intent.</p>12:16
       <p class="tools">Figma, UI-kit, Perfect Pixel, browser DevTools.</p>
     </article>
 
@@ -391,7 +391,7 @@ footer{padding-block:2rem 3rem;display:flex;justify-content:space-between;gap:1r
         </g>
       </svg>
       <h3>Automation</h3>
-      <p>I'm earlier on this path than on manual testing, and building on it. Playwright with JavaScript for end-to-end regression, run in Jenkins and read in Allure. Before that, Selenium, Selenide and JUnit in Java.</p>
+      <p>I have hands-on experience writing automated tests across different tools, including Playwright and Selenium, and I know how to use automation to speed up testing and catch regressions earlier.</p>
       <p class="tools">Playwright, Jenkins, Allure, Selenium, Maven, Gradle.</p>
     </article>
 
@@ -466,7 +466,7 @@ footer{padding-block:2rem 3rem;display:flex;justify-content:space-between;gap:1r
           <li>Joined planning meetings for new and existing features, bringing QA experience and user needs into the discussion. Worked daily with developers, business analysts, project managers, product owners and business partners.</li>
           <li>Designed the end-to-end process for handing finished projects from QA to customer representatives, including how new requests and misunderstandings are handled.</li>
           <li>Took part in a multi-year platform rewrite while requirements and processes kept changing. As a team, we ended up with a system that was 80% more stable and responded much faster.</li>
-          <li>In my last six months, wrote Playwright and JavaScript end-to-end regression tests (about 20% of my time), ran them in Jenkins and reviewed the reports in Allure.</li>
+          <li>In my last six months, managed Playwright and JavaScript end-to-end regression tests (about 20% of my time), ran them in Jenkins and reviewed the reports in Allure.</li>
         </ul>
         <p class="stack">Jira, Confluence, Figma, Kafka, Postman, Swagger, PostgreSQL, MongoDB, Elasticsearch, Jenkins, Allure.</p>
       </div>
